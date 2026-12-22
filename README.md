@@ -1,77 +1,78 @@
-# 🏰 RPG Medieval Web
+# 🏰 Medieval RPG Web
 
 <img width="1917" height="963" alt="Image" src="https://github.com/user-attachments/assets/ee70df1e-1436-4f2d-8e8c-398739ba5364" />
 
-## 📖 Sobre o Projeto
-Este projeto foi desenvolvido durante o curso técnico de Informática, na disciplina de Programação Web. O objetivo era aplicar, na prática, conceitos de **HTML, CSS, JavaScript** e **orientação a objetos**.
+## 📖 About the Project
 
-A proposta consistia na criação de uma aplicação temática inspirada em um **RPG medieval**, seguindo requisitos específicos definidos em sala, como estrutura de telas e uso de lógica orientada a objetos.
+This project was developed during a Technical Computer Science course, as part of the Web Programming subject. Its main goal was to put into practice concepts of **HTML, CSS, JavaScript**, and **Object-Oriented Programming (OOP)**.
 
----
-
-## 🎮 Funcionalidades
-
-O sistema é composto por três telas principais:
-
-- **Tela Inicial**
-  - Navegação para jogar, créditos ou sair
-- **Tela de Jogo**
-  - Seleção de classes
-  - Estrutura baseada em RPG
-- **Tela de Créditos**
-  - Exibição dos desenvolvedores do projeto
+The proposal was to create a medieval **RPG-themed application**, following specific classroom requirements, such as screen structure and the implementation of object-oriented programming logic.
 
 ---
 
-## ⚔️ Classes do Jogo
+## 🎮 Features
 
-O projeto implementa um sistema básico de classes, incluindo:
+The system consists of three main screens:
 
-- 🛡️ Cavaleiro  
-- 🗡️ Ladino  
-- 🔮 Mago  
-- (Outras classes podem ser adicionadas)
-
-Cada classe pode possuir atributos e comportamentos próprios, permitindo expansão futura do sistema.
-
----
-
-## 🧠 Conceitos Aplicados
-
-- Estruturação de páginas com **HTML**
-- Estilização com **CSS**
-- Interatividade com **JavaScript**
-- Uso de **Orientação a Objetos**
-- Organização de telas e fluxo de navegação
+- **Main Menu**
+  - Navigation options to play, view credits, or exit.
+- **Game Screen**
+  - Character class selection.
+  - RPG-based structure.
+- **Credits Screen**
+  - Displays the project's developers.
 
 ---
 
-## 📚 Objetivo Acadêmico
+## ⚔️ Character Classes
 
-Este trabalho teve como foco consolidar o aprendizado prático em desenvolvimento web, integrando lógica de programação com construção de interfaces e simulação de sistemas simples.
+The project implements a basic class system, including:
 
----
+- 🛡️ Knight
+- 🗡️ Rogue
+- 🔮 Mage
+- (Additional classes can be added.)
 
-## 👨‍💻 Desenvolvedores
-
-- Josimar Chagas 
-- Hian Clovis  
-
----
-
-## 🚀 Possíveis Melhorias
-
-- Sistema de combate
-- Inventário
-- Persistência de dados
-- Interface mais dinâmica
-- Expansão das classes e habilidades
+Each class can have its own attributes and behaviors, allowing for future system expansion.
 
 ---
 
-## 📌 Status do Projeto
+## 🧠 Concepts Applied
 
-✅ Concluído (versão acadêmica)  
-🔧 Aberto para melhorias futuras
+- Page structure using **HTML**.
+- Styling with **CSS**.
+- Interactivity with **JavaScript**.
+- Implementation of **Object-Oriented Programming**.
+- Screen organization and navigation flow.
 
-⚠️ Atenção: Este projeto não receberá atualizações no momento, mas há planos futuros para implementação de um sistema de batalha, atualmente em estudo.
+---
+
+## 📚 Academic Objective
+
+This project aimed to consolidate practical knowledge in web development by combining programming logic, interface development, and the simulation of simple systems.
+
+---
+
+## 👨‍💻 Developers
+
+- Josimar Chagas
+- Hian Clovis
+
+---
+
+## 🚀 Possible Improvements
+
+- Combat system.
+- Inventory system.
+- Data persistence.
+- More dynamic user interface.
+- Expansion of character classes and abilities.
+
+---
+
+## 📌 Project Status
+
+✅ Completed (Academic Version)  
+🔧 Open to future improvements.
+
+⚠️ **Note:** This project will not receive updates at the moment. However, there are future plans to implement a battle system, which is currently under consideration.
